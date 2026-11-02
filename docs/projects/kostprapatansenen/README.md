@@ -12,7 +12,7 @@
 | **URL Produksi** | [https://kostprapatansenen.com/](https://kostprapatansenen.com/) |
 | **Login Admin** | `https://kostprapatansenen.com/login` |
 | **Repositori Git** | [github.com/suryantarastephanus/kostprapatansenen](https://github.com/suryantarastephanus/kostprapatansenen.git) |
-| **Pilar Portofolio** | **Full-Stack Vibe Coding**, **QA Engineering**, **Hosting Technology**, **Tech Support** |
+| **Pilar Portofolio** | **Vibe Coding** · **Hosting Technology** |
 | **Status** | 🟢 Live & Beroperasi di Produksi |
 
 ---
@@ -29,25 +29,18 @@
 
 ## 🚀 Peran & Kontribusi Utama
 
-### 1. 🔍 QA Engineering (Quality Assurance)
-- **End-to-End Tenant Lifecycle**: Merancang dan menguji skenario mulai dari calon penyewa browsing kamar, mengisi form leads, konversi sewa, onboarding check-in (catat kWh listrik awal), hingga checkout.
-- **Webhook & Chat Integration Testing**: Memastikan stabilitas integrasi webhook WAHA → n8n → PostgreSQL agar pesan masuk tidak terduplikasi (*idempotency*) dan status *Human Override* berfungsi mulus saat admin mengambil alih chat.
-- **Data Integrity & Security Testing**: Pengujian hak akses modul admin, enkripsi data KTP sensitif penghuni, serta proteksi captcha Cloudflare Turnstile pada form login.
-
-### 2. ⚡ Vibe Coding (Modern Full-Stack Development)
+### 1. ⚡ Vibe Coding (Modern Full-Stack Development)
 - **Executive BI Dashboard**: Membangun visualisasi 4 pilar operasional (Okupansi 24 Bulan, Efisiensi Omset/RevPAR, Ketahanan Kas & Blu, Rasio Beban OER).
 - **Interactive 24-Month Heatmap**: Matriks timeline interaktif tingkat keterisian tiap unit kamar (2025–2026) dengan filter komparatif tahunan.
 - **WhatsApp Web-style Live Chat UI**: Antarmuka obrolan dua arah yang responsif, dilengkapi panel informasi calon penyewa, toggle bot vs admin, dan auto-polling.
 - **Modul Operasional & Kalender**: Sistem logbook kejadian cepat, agenda kebersihan, dan pemeliharaan properti.
+- **Rich Content Management**: Modul artikel hyper-local SEO menggunakan TipTap editor, FAQ interaktif, dan manajemen testimoni penghuni.
 
-### 3. 🌐 Hosting Technology & DevOps
+### 2. 🌐 Hosting Technology & DevOps
 - **Server Deployment**: Setup deployment menggunakan Nixpacks / container di environment VPS cloud.
 - **Domain & SSL**: Konfigurasi DNS record, SSL/TLS encryption via Cloudflare, dan Nginx optimization.
 - **Database Architecture**: Perancangan skema PostgreSQL (`rooms`, `tenants`, `financial_records`, `leads`, `chats`, `messages`) dan skrip automasi cadangan database harian.
-
-### 4. 🛠️ Tech Support & Maintenance
-- **System Monitoring**: Memantau ketersediaan bot WAHA dan antrean eksekusi n8n secara berkala.
-- **Troubleshooting**: Penanganan kendala sinkronisasi saldo bank / mutasi buku kas dan logbook insiden operasional kost.
+- **Webhook & Service Integration**: Routing webhook terpusat antara VPS host, endpoint WAHA, dan workflow instance n8n.
 
 ---
 
@@ -123,3 +116,4 @@ Semua screenshot telah diekstrak dan disimpan dalam resolusi tinggi di:
 | `13_faqs.png` | 1440×900 | Manajemen Tanya Jawab Umum |
 | `14_testimonials.png` | 1440×900 | Manajemen Ulasan & Testimoni |
 | `15_users.png` | 1440×900 | Manajemen Hak Akses Pengguna |
+
