@@ -135,3 +135,4 @@ Semua screenshot telah diekstrak dan disimpan dalam resolusi tinggi di:
 | `02_tenant_admin_08_activity-logs.png` | 1440×900 | Audit Trail & Supervisor Override |
 | `03_supervisor_dashboard.png` | 1440×900 | Dashboard Supervisor Toko |
 | `04_kasir_pos_terminal.png` | 1440×900 | Terminal POS Operasional Kasir |
+
