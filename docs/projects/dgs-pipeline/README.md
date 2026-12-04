@@ -1,6 +1,6 @@
-# 🤖 Project Dossier: DGS Pipeline & Support Monitor (Internal Project)
+# 🎫 Project Dossier: Internal Ticketing System (DGS Support Monitor & Operations Console)
 
-> **Operations Console, Remote ETL Pipeline Runner, WhatsApp Support Ticket Monitor & Broadcast Center berbasis Python + Telegram Bot + Flask**
+> **Sistem Ticketing Internal Berbasis WhatsApp Group Monitor, SLA Tracking, Telegram Mini App & Operations Console (Python + Flask + Neon PostgreSQL)**
 
 ---
 
@@ -8,7 +8,8 @@
 
 | Informasi | Detail |
 |---|---|
-| **Nama Proyek** | DGS Pipeline & Support Monitor (**Internal Operations Platform**) |
+| **Nama Proyek** | Internal Ticketing System — DGS Support Monitor & Operations Console |
+| **Kategori** | **Internal Ticketing System** & Operations Automation |
 | **URL Produksi** | [https://1st-dgs-tele-bot.nbpypt.easypanel.host/](https://1st-dgs-tele-bot.nbpypt.easypanel.host/) |
 | **Telegram Mini App** | `https://1st-dgs-tele-bot.nbpypt.easypanel.host/mini-app/support-tickets` |
 | **Repositori Git** | [github.com/suryantarastephanus/bot-tele-phyton](https://github.com/suryantarastephanus/bot-tele-phyton.git) |
@@ -20,14 +21,14 @@
 
 ## 👥 Arsitektur Multi-Platform & Hak Akses
 
-Sistem ini menggabungkan **Web Operations Console**, **Telegram Bot (`@dgs_q_bot`)**, dan **Telegram Mini App** dengan kontrol akses berbasis peran (*RBAC*) dan isolasi proyek:
+Sistem ticketing internal ini mengintegrasikan **WhatsApp Group Monitoring**, **Web Admin Console (`/admin`)**, **Telegram Mini App**, dan **Telegram Bot** dalam satu platform terpadu dengan kontrol akses berbasis peran (*RBAC*):
 
 | Platform / Role | Cakupan Akses & Wewenang |
 |---|---|
-| **Admin Web Console (`/admin`)** | Manajemen pengguna Web & Telegram (`#users`, `#telegram`), katalog pipeline ETL (`#pipelines`), **WhatsApp Support Ticket Monitor** (`#tickets`), **Broadcast Center** (`#broadcast`), **Server Health Monitoring** (`#monitoring`), dan **Activity Analytics** (`#analytics`). |
-| **Operator Web (`/`)** | Trigger eksekusi script ETL per project (Sinde, Sunco, Greenfields, Kino), pantau status real-time, dan unduh laporan Excel/hasil sync Google Sheets sesuai proyek yang diizinkan. |
-| **Telegram Bot (`@dgs_q_bot`)** | Remote Pipeline Runner dari ponsel melalui tombol interaktif per proyek (`[▶️ Script]`, `[⚡ Jalankan Semua]`, `[📊 Buka Google Sheet]`) dengan eksekusi background async & notifikasi durasi. |
-| **Support Ticket Mini App** | Pemantauan tiket bantuan grup WhatsApp secara real-time, detail SLA (1st Reply & Start → Closed), serta aksi operasional (*Close*, *Pending*, *Escalate*, *Cancel*). |
+| **Support Ticket Monitor (`/admin#tickets`)** | Pemantauan tiket bantuan grup WhatsApp secara real-time, penomoran otomatis per proyek (`#BDK26120401`), pelacakan status (`OPEN`, `PENDING`, `ESCALATED`, `CLOSED`, `CANCELLED`), analitik SLA (*1st Reply*, *Start → Closed*, *P50 Median*), serta manajemen *Groups & Alias* dengan *Project Code*. |
+| **Support Ticket Mini App** | Antarmuka mobile di dalam Telegram untuk tim support memantau tiket masuk, melihat detail SLA & riwayat percakapan, serta mengeksekusi aksi (*Close*, *Pending*, *Reopen*, *Escalate*, *Cancel*) langsung dari ponsel. |
+| **Admin Web Console (`/admin`)** | Manajemen pengguna Web & Telegram (`#users`, `#telegram`), **Broadcast Center** grup WhatsApp (`#broadcast`), **Server Health Monitoring** (`#monitoring`), **Activity Analytics** (`#analytics`), serta katalog pipeline (`#pipelines`). |
+| **Operator & Bot (`@dgs_q_bot`)** | Portal operasional & bot Telegram untuk eksekusi job/pipeline pendukung per proyek (Sinde, Sunco, Greenfields, Kino) serta notifikasi tiket baru real-time. |
 
 ---
 
@@ -44,11 +45,11 @@ Sistem ini menggabungkan **Web Operations Console**, **Telegram Bot (`@dgs_q_bot
 
 ## 🚀 Peran & Kontribusi Utama
 
-### 1. ⚡ Vibe Coding (Operations Console, ETL Bot & Support Monitor)
-- **Remote ETL Pipeline Runner**: Mengorkestrasi eksekusi script ETL Python (`sinde_*`, `sunco_*`, `gf_*`) ke database MySQL DigiStrike dan sinkronisasi otomatis ke Google Sheets maupun ekspor Excel, baik melalui Web Console maupun Telegram Bot.
-- **WhatsApp Support Ticket Monitor (v1 → v2.1.4)**: Sistem pelacakan tiket bantuan dari grup WhatsApp dengan penomoran harian per proyek (`#BDK26120401`), status `OPEN / PENDING / ESCALATED / CLOSED / CANCELLED`, metrik SLA (`Today Avg`, `MTD Avg`, `P50 Median`), serta **Telegram Mini App**.
-- **Broadcast Center**: Konsol pengiriman pesan terjadwal/massal ke grup WhatsApp berdasarkan kategori dan template pesan.
-- **Analytics & Server Monitoring**: Leaderboard aktivitas pengguna Web & Telegram serta pemantauan kesehatan server & koneksi database.
+### 1. ⚡ Vibe Coding (Internal Ticketing System & Operations Automation)
+- **WhatsApp Support Ticket Monitor (v1 → v2.1.4)**: Sistem ticketing internal terpusat yang menangkap laporan dari grup WhatsApp dengan penomoran harian per proyek (`#BDK26120401`), alur status lengkap (`OPEN / PENDING / ESCALATED / CLOSED / CANCELLED`), modal detail `<dialog>` 3-zona, serta analitik SLA (`Today Avg`, `MTD Avg`, `All-Time Avg`, `P50 Median`, `Min–Max`).
+- **Telegram Mini App Support Tickets**: Portal mobile ringan (`/mini-app/support-tickets`) agar tim support dapat merespons, menutup, atau mengeskalasi tiket langsung dari Telegram.
+- **Broadcast Center**: Konsol pengiriman pengumuman massal ke grup WhatsApp berdasarkan kategori dan template pesan.
+- **Analytics, Monitoring & Pipeline Automation**: Leaderboard aktivitas tim, pemantauan kesehatan server, serta integrasi eksekusi pipeline ETL pendukung ke Google Sheets & Excel.
 
 ### 2. 🔍 QA Engineering (Reliabilitas, Concurrency & Regression Testing)
 - **Automated Test Suite (`pytest`)**: Pengujian unit & integrasi untuk access control, pipeline runner concurrency lock, dan service tiket.
