@@ -2,6 +2,10 @@
 
 Semua perubahan signifikan pada proyek ini dicatat mengikuti standar [Semantic Versioning](https://semver.org/).
 
+## [1.1.1] - 2026-12-05
+### Added
+- Logo & set favicon kustom **Teten.dev** (`favicon.svg`, `favicon-16x16.png`, `favicon-32x32.png`, `apple-touch-icon.png`, `favicon.ico`) serta integrasi pada `Navbar.tsx`.
+
 ## [1.1.0] - 2026-12-05
 ### Changed
 - **Impeccable Redesign (Precision Instrument Telemetry Deck)**: Mengganti seluruh sistem visual ke latar matte charcoal-slate `#0B0F17`, permukaan titanium `#111622`, border hairline `#1E293B`, sinyal `#10B981`, aksen cobalt `#3B82F6`, serta tipografi `Barlow` + `JetBrains Mono`.

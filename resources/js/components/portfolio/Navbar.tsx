@@ -1,5 +1,5 @@
 import { Link } from '@inertiajs/react';
-import { Menu, Terminal, X } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
 import { useEffect, useState } from 'react';
 
 const NAV_ITEMS = [
@@ -67,9 +67,11 @@ export default function Navbar() {
                     href="/"
                     className="flex cursor-pointer items-center gap-2.5 rounded-md px-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500"
                 >
-                    <span className="flex h-8 w-8 items-center justify-center rounded-md border border-slate-700 bg-[#111622] text-blue-400">
-                        <Terminal className="h-4 w-4" aria-hidden="true" />
-                    </span>
+                    <img
+                        src="/favicon.svg"
+                        alt="Teten.dev Logo"
+                        className="h-8 w-8 rounded-md"
+                    />
                     <span className="font-display text-lg font-bold tracking-tight text-slate-100">
                         Teten.dev
                     </span>

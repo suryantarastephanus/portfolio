@@ -1,9 +1,18 @@
 <?php
 
 return [
-    'current' => '1.1.0',
+    'current' => '1.1.1',
     'released_at' => '2026-12-05',
     'changelog' => [
+        [
+            'version' => '1.1.1',
+            'date' => '2026-12-05',
+            'title' => 'Custom Teten.dev Logo & Favicon Set',
+            'changes' => [
+                'Pembuatan logo kustom Teten.dev (Precision Telemetry monogram T_ dengan titik sinyal emerald) untuk favicon.svg, favicon-16x16.png, favicon-32x32.png, apple-touch-icon.png, dan favicon.ico.',
+                'Sinkronisasi ikon brand di Navbar menggunakan logo /favicon.svg.',
+            ],
+        ],
         [
             'version' => '1.1.0',
             'date' => '2026-12-05',
