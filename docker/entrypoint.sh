@@ -11,16 +11,15 @@ if [ ! -f .env ]; then
     cp .env.example .env
 fi
 
-# Helper function untuk update atau append key=value ke .env (mendukung baris yang dikomentari # KEY=)
+# Helper function untuk update atau append key="value" ke .env secara aman (mendukung spasi, &, |, dan baris komentar # KEY=)
 set_env_var() {
     key="$1"
     val="$2"
     if [ -n "$val" ]; then
-        if grep -q "^#\? *${key}=" .env; then
-            sed -i "s|^#\? *${key}=.*|${key}=${val}|" .env
-        else
-            echo "${key}=${val}" >> .env
-        fi
+        escaped_val=$(printf '%s' "$val" | sed 's/\\/\\\\/g; s/"/\\"/g')
+        grep -v "^#\? *${key}=" .env > .env.tmp || true
+        mv .env.tmp .env
+        printf '%s="%s"\n' "$key" "$escaped_val" >> .env
     fi
 }
 
