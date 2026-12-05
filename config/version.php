@@ -1,9 +1,17 @@
 <?php
 
 return [
-    'current' => '1.1.1',
+    'current' => '1.1.2',
     'released_at' => '2026-12-05',
     'changelog' => [
+        [
+            'version' => '1.1.2',
+            'date' => '2026-12-05',
+            'title' => 'Unified Website & App Brand Logo',
+            'changes' => [
+                'Mengganti AppLogoIcon (Dashboard, Auth Login/Register, Sidebar, Header) dan Footer agar menggunakan logo kustom Teten.dev (sama dengan favicon.svg).',
+            ],
+        ],
         [
             'version' => '1.1.1',
             'date' => '2026-12-05',

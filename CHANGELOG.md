@@ -2,6 +2,10 @@
 
 Semua perubahan signifikan pada proyek ini dicatat mengikuti standar [Semantic Versioning](https://semver.org/).
 
+## [1.1.2] - 2026-12-05
+### Changed
+- Menyeragamkan logo di seluruh website (`AppLogoIcon`, `AppLogo`, halaman Auth, Dashboard, dan `Footer`) menggunakan logo kustom **Teten.dev** yang sama dengan `favicon.svg`.
+
 ## [1.1.1] - 2026-12-05
 ### Added
 - Logo & set favicon kustom **Teten.dev** (`favicon.svg`, `favicon-16x16.png`, `favicon-32x32.png`, `apple-touch-icon.png`, `favicon.ico`) serta integrasi pada `Navbar.tsx`.

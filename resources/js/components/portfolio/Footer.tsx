@@ -12,11 +12,18 @@ export default function Footer() {
     return (
         <footer className="relative z-10 border-t border-slate-800 bg-[#0b0f17] py-8">
             <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-3 px-4 text-center sm:flex-row sm:px-6 lg:px-8">
-                <p className="text-xs text-slate-400">
-                    © {new Date().getFullYear()} Suryantara Stephanus (Teten).
-                    Built with Laravel 13, Inertia v3, React 19 &amp; Neon
-                    PostgreSQL.
-                </p>
+                <div className="flex items-center gap-2.5">
+                    <img
+                        src="/favicon.svg"
+                        alt="Teten.dev Logo"
+                        className="h-5 w-5 rounded"
+                    />
+                    <p className="text-xs text-slate-400">
+                        © {new Date().getFullYear()} Suryantara Stephanus
+                        (Teten). Built with Laravel 13, Inertia v3, React 19
+                        &amp; Neon PostgreSQL.
+                    </p>
+                </div>
 
                 <div className="flex flex-wrap items-center justify-center gap-3">
                     <span className="font-mono text-xs text-slate-400">

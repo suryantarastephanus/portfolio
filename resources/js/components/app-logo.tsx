@@ -18,7 +18,7 @@ export default function AppLogo() {
                     {appName}
                 </span>
                 <span className="text-muted-foreground truncate font-mono text-[10px] leading-none">
-                    Boilerplate
+                    Portfolio
                 </span>
             </div>
         </>
