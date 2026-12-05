@@ -12,6 +12,11 @@ Route::get('/projects/{project:slug}', [PortfolioController::class, 'show'])->na
 Route::post('/comments', [PortfolioController::class, 'storeComment'])->name('comments.store');
 Route::post('/contact', [PortfolioController::class, 'storeContact'])->name('contact.store');
 Route::get('/api/health', HealthController::class)->name('api.health');
+Route::get('/api/version', fn () => response()->json([
+    'version' => config('version.current'),
+    'released_at' => config('version.released_at'),
+    'changelog' => config('version.changelog'),
+]))->name('api.version');
 
 Route::middleware(['auth', 'verified'])->group(function () {
     Route::get('dashboard', [DashboardController::class, 'index'])->name('dashboard');

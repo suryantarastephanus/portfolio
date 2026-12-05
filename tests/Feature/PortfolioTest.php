@@ -60,3 +60,14 @@ test('db keep-alive command succeeds', function (): void {
     $this->artisan('db:keep-alive')
         ->assertExitCode(0);
 });
+
+test('version endpoint returns semantic version and changelog', function (): void {
+    $response = $this->getJson('/api/version');
+
+    $response->assertOk()
+        ->assertJsonStructure([
+            'version',
+            'released_at',
+            'changelog',
+        ]);
+});

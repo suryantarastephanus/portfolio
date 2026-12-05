@@ -56,3 +56,16 @@ export interface PortfolioStats {
     certificatesCount: number;
     yearsExperience: number;
 }
+
+export interface ChangelogEntry {
+    version: string;
+    date: string;
+    title: string;
+    changes: string[];
+}
+
+export interface AppVersion {
+    current: string;
+    released_at: string;
+    changelog: ChangelogEntry[];
+}
