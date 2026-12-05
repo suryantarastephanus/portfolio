@@ -1,9 +1,19 @@
 <?php
 
 return [
-    'current' => '1.0.0',
+    'current' => '1.0.1',
     'released_at' => '2026-12-05',
     'changelog' => [
+        [
+            'version' => '1.0.1',
+            'date' => '2026-12-05',
+            'title' => 'GitHub Metadata & Clean Repository Links',
+            'changes' => [
+                'Pembaruan README.md utama portofolio dengan tautan produksi EasyPanel, repositori GitHub, serta tabel dossier 5 proyek.',
+                'Pembaruan tautan Repository pada App Header ke github.com/suryantarastephanus/portfolio.',
+                'Normalisasi repo_url seluruh proyek di PortfolioSeeder agar mengarah langsung ke halaman repositori GitHub.',
+            ],
+        ],
         [
             'version' => '1.0.0',
             'date' => '2026-12-05',

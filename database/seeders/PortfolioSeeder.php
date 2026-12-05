@@ -29,7 +29,7 @@ class PortfolioSeeder extends Seeder
                 ],
                 'tech_stack' => ['Laravel', 'React 19', 'Inertia.js v3', 'TypeScript', 'Tailwind CSS v4', 'PostgreSQL', 'Fortify & Passkeys', 'Docker'],
                 'live_url' => 'https://waroeng.umkaem.my.id/',
-                'repo_url' => 'https://github.com/suryantarastephanus/kasir.git',
+                'repo_url' => 'https://github.com/suryantarastephanus/kasir',
                 'thumbnail_path' => '/images/projects/waroeng-pos/tenant_admin_pos.png',
                 'screenshots' => [
                     ['src' => '/images/projects/waroeng-pos/landing.png', 'label' => 'Landing Page Publik', 'role' => 'Public'],
@@ -66,7 +66,7 @@ class PortfolioSeeder extends Seeder
                 ],
                 'tech_stack' => ['Laravel', 'React 19', 'Inertia.js v3', 'TypeScript', 'Tailwind CSS v4', 'PostgreSQL', 'n8n & WAHA', 'Nixpacks'],
                 'live_url' => 'https://kostprapatansenen.com/',
-                'repo_url' => 'https://github.com/suryantarastephanus/kostprapatansenen.git',
+                'repo_url' => 'https://github.com/suryantarastephanus/kostprapatansenen',
                 'thumbnail_path' => '/images/projects/kostprapatansenen/dashboard.png',
                 'screenshots' => [
                     ['src' => '/images/projects/kostprapatansenen/landing.png', 'label' => 'Website Publik & Hero SEO', 'role' => 'Public'],
@@ -100,7 +100,7 @@ class PortfolioSeeder extends Seeder
                 ],
                 'tech_stack' => ['Flutter', 'Riverpod 3', 'Supabase', 'Firebase FCM', 'Laravel', 'React 19', 'Tailwind CSS v4', 'Docker'],
                 'live_url' => 'https://lansiacare.umkaem.my.id/',
-                'repo_url' => 'https://github.com/suryantarastephanus/lansiacare.git',
+                'repo_url' => 'https://github.com/suryantarastephanus/lansiacare',
                 'thumbnail_path' => '/images/projects/lansiacare/web_landing.png',
                 'screenshots' => [
                     ['src' => '/images/projects/lansiacare/web_landing.png', 'label' => 'Website Portal LansiaCare', 'role' => 'Website'],
@@ -134,7 +134,7 @@ class PortfolioSeeder extends Seeder
                 ],
                 'tech_stack' => ['Laravel 13', 'Inertia.js v3', 'React 19', 'TypeScript', 'Tailwind CSS v4', 'MySQL', 'DomPDF', 'PhpSpreadsheet'],
                 'live_url' => null,
-                'repo_url' => 'https://github.com/suryantarastephanus/sekolah.git',
+                'repo_url' => 'https://github.com/suryantarastephanus/sekolah',
                 'thumbnail_path' => '/images/projects/sips/admin_dashboard.png',
                 'screenshots' => [
                     ['src' => '/images/projects/sips/login.png', 'label' => 'Portal Login SIPS', 'role' => 'Auth'],
@@ -169,7 +169,7 @@ class PortfolioSeeder extends Seeder
                 ],
                 'tech_stack' => ['Python', 'Flask', 'Waitress', 'Telegram Bot API', 'Neon PostgreSQL', 'Docker', 'EasyPanel', 'Pytest'],
                 'live_url' => 'https://1st-dgs-tele-bot.nbpypt.easypanel.host/',
-                'repo_url' => 'https://github.com/suryantarastephanus/bot-tele-phyton.git',
+                'repo_url' => 'https://github.com/suryantarastephanus/bot-tele-phyton',
                 'thumbnail_path' => '/images/projects/dgs-pipeline/admin_tickets.png',
                 'screenshots' => [
                     ['src' => '/images/projects/dgs-pipeline/login.png', 'label' => 'Portal Login Operations Console', 'role' => 'Public'],

@@ -2,6 +2,12 @@
 
 Semua perubahan signifikan pada proyek ini dicatat mengikuti standar [Semantic Versioning](https://semver.org/).
 
+## [1.0.1] - 2026-12-05
+### Changed
+- Pembaruan `README.md` utama portofolio dengan informasi repositori GitHub, URL produksi EasyPanel, dan ringkasan 5 dossier proyek.
+- Pembaruan link `Repository` di `app-header.tsx` dari `laravel/react-starter-kit` ke `https://github.com/suryantarastephanus/portfolio`.
+- Pembersihan akhiran `.git` pada `repo_url` 5 proyek di `PortfolioSeeder.php` agar tautan langsung membuka halaman repositori GitHub.
+
 ## [1.0.0] - 2026-12-05
 ### Added
 - **Portfolio UI (Opsi A + Space Grotesk & Archivo)**: Landing page dengan Hero + Typewriter, About + 3 Stat Cards, 3-Tab Portfolio Showcase (`Projects`, `Tracks`, `Tech Stack`), Contact Form, dan Public Comments Board.

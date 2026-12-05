@@ -51,7 +51,7 @@ const mainNavItems: NavItem[] = [
 const rightNavItems: NavItem[] = [
     {
         title: 'Repository',
-        href: 'https://github.com/laravel/react-starter-kit',
+        href: 'https://github.com/suryantarastephanus/portfolio',
         icon: Folder,
     },
     {
