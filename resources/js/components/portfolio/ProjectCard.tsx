@@ -13,11 +13,14 @@ export default function ProjectCard({ project, index }: ProjectCardProps) {
     return (
         <article className="group flex h-full flex-col overflow-hidden rounded-xl border border-slate-800 bg-[#111622] transition duration-200 hover:border-slate-600">
             {/* Header Strip */}
-            <div className="flex items-center justify-between border-b border-slate-800 bg-[#0e131e] px-4 py-2.5">
-                <span className="font-mono text-[11px] font-medium text-slate-400">
+            <div className="flex items-center justify-between gap-2 border-b border-slate-800 bg-[#0e131e] px-4 py-2.5">
+                <span
+                    className="min-w-0 truncate font-mono text-[11px] font-medium text-slate-400"
+                    title={`PLATE ${plateNumber} · ${project.category}`}
+                >
                     PLATE {plateNumber} · {project.category}
                 </span>
-                <span className="rounded border border-emerald-500/30 bg-emerald-500/10 px-2 py-0.5 font-mono text-[10px] font-medium text-emerald-400">
+                <span className="shrink-0 whitespace-nowrap rounded border border-emerald-500/30 bg-emerald-500/10 px-2 py-0.5 font-mono text-[10px] font-medium text-emerald-400">
                     {project.status}
                 </span>
             </div>
