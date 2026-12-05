@@ -379,3 +379,51 @@ input[type='number'] {
         width: 48mm !important;
     }
 }
+
+/* =========================================================
+ * Portfolio V5 — Opsi A (Deep Space Indigo-Violet + Grotesk)
+ * ========================================================= */
+.portfolio-shell {
+    --pf-bg: #030014;
+    --pf-card: rgba(15, 17, 36, 0.72);
+    --pf-primary: #6366f1;
+    --pf-accent: #a855f7;
+    --pf-fg: #f8fafc;
+    --pf-muted: #cbd5e1;
+    --pf-border: rgba(255, 255, 255, 0.1);
+    background-color: var(--pf-bg);
+    color: var(--pf-fg);
+    font-family: 'Archivo', ui-sans-serif, system-ui, sans-serif;
+}
+
+.portfolio-shell h1,
+.portfolio-shell h2,
+.portfolio-shell h3,
+.portfolio-shell .font-display {
+    font-family: 'Space Grotesk', ui-sans-serif, system-ui, sans-serif;
+}
+
+@keyframes pf-blob {
+    0%,
+    100% {
+        transform: translate3d(0, 0, 0) scale(1);
+    }
+    50% {
+        transform: translate3d(0, -18px, 0) scale(1.04);
+    }
+}
+
+.animate-pf-blob {
+    animation: pf-blob 9s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .animate-pf-blob,
+    .animate-bounce,
+    .animate-pulse {
+        animation: none !important;
+    }
+    html {
+        scroll-behavior: auto !important;
+    }
+}
