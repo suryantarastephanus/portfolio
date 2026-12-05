@@ -2,7 +2,6 @@
 
 use App\Http\Controllers\Admin\PortfolioManagementController;
 use App\Http\Controllers\DashboardController;
-use App\Http\Controllers\HealthController;
 use App\Http\Controllers\PortfolioController;
 use App\Http\Controllers\UserController;
 use Illuminate\Support\Facades\Route;
@@ -11,12 +10,6 @@ Route::get('/', [PortfolioController::class, 'index'])->name('home');
 Route::get('/projects/{project:slug}', [PortfolioController::class, 'show'])->name('projects.show');
 Route::post('/comments', [PortfolioController::class, 'storeComment'])->name('comments.store');
 Route::post('/contact', [PortfolioController::class, 'storeContact'])->name('contact.store');
-Route::get('/api/health', HealthController::class)->name('api.health');
-Route::get('/api/version', fn () => response()->json([
-    'version' => config('version.current'),
-    'released_at' => config('version.released_at'),
-    'changelog' => config('version.changelog'),
-]))->name('api.version');
 
 Route::middleware(['auth', 'verified'])->group(function () {
     Route::get('dashboard', [DashboardController::class, 'index'])->name('dashboard');

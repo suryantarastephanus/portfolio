@@ -78,7 +78,7 @@ health.head = (options?: RouteQueryOptions): RouteDefinition<'head'> => ({
     
     health.form = healthForm
 /**
- * @see routes/web.php:15
+ * @see routes/api.php:7
  * @route '/api/version'
  */
 export const version = (options?: RouteQueryOptions): RouteDefinition<'get'> => ({
@@ -92,7 +92,7 @@ version.definition = {
 } satisfies RouteDefinition<["get","head"]>
 
 /**
- * @see routes/web.php:15
+ * @see routes/api.php:7
  * @route '/api/version'
  */
 version.url = (options?: RouteQueryOptions) => {
@@ -100,7 +100,7 @@ version.url = (options?: RouteQueryOptions) => {
 }
 
 /**
- * @see routes/web.php:15
+ * @see routes/api.php:7
  * @route '/api/version'
  */
 version.get = (options?: RouteQueryOptions): RouteDefinition<'get'> => ({
@@ -108,7 +108,7 @@ version.get = (options?: RouteQueryOptions): RouteDefinition<'get'> => ({
     method: 'get',
 })
 /**
- * @see routes/web.php:15
+ * @see routes/api.php:7
  * @route '/api/version'
  */
 version.head = (options?: RouteQueryOptions): RouteDefinition<'head'> => ({
@@ -117,7 +117,7 @@ version.head = (options?: RouteQueryOptions): RouteDefinition<'head'> => ({
 })
 
     /**
- * @see routes/web.php:15
+ * @see routes/api.php:7
  * @route '/api/version'
  */
     const versionForm = (options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
@@ -126,7 +126,7 @@ version.head = (options?: RouteQueryOptions): RouteDefinition<'head'> => ({
     })
 
             /**
- * @see routes/web.php:15
+ * @see routes/api.php:7
  * @route '/api/version'
  */
         versionForm.get = (options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
@@ -134,7 +134,7 @@ version.head = (options?: RouteQueryOptions): RouteDefinition<'head'> => ({
             method: 'get',
         })
             /**
- * @see routes/web.php:15
+ * @see routes/api.php:7
  * @route '/api/version'
  */
         versionForm.head = (options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
