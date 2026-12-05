@@ -2,6 +2,12 @@
 
 Semua perubahan signifikan pada proyek ini dicatat mengikuti standar [Semantic Versioning](https://semver.org/).
 
+## [1.1.0] - 2026-12-05
+### Changed
+- **Impeccable Redesign (Precision Instrument Telemetry Deck)**: Mengganti seluruh sistem visual ke latar matte charcoal-slate `#0B0F17`, permukaan titanium `#111622`, border hairline `#1E293B`, sinyal `#10B981`, aksen cobalt `#3B82F6`, serta tipografi `Barlow` + `JetBrains Mono`.
+- **Live System Inspector (First Viewport)**: Pengunjung dapat langsung menginspeksi screenshot & status ke-5 sistem produksi dari viewport pertama.
+- **3-Station Delivery Method & Numbered Plates**: Penyajian alur kerja 3 stasiun dan kartu proyek bernomor `PLATE 01`–`PLATE 05`.
+
 ## [1.0.1] - 2026-12-05
 ### Changed
 - Pembaruan `README.md` utama portofolio dengan informasi repositori GitHub, URL produksi EasyPanel, dan ringkasan 5 dossier proyek.

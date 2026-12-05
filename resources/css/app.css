@@ -381,45 +381,43 @@ input[type='number'] {
 }
 
 /* =========================================================
- * Portfolio V5 — Opsi A (Deep Space Indigo-Violet + Grotesk)
+ * Impeccable — Precision Instrument Telemetry Deck
  * ========================================================= */
 .portfolio-shell {
-    --pf-bg: #030014;
-    --pf-card: rgba(15, 17, 36, 0.72);
-    --pf-primary: #6366f1;
-    --pf-accent: #a855f7;
-    --pf-fg: #f8fafc;
-    --pf-muted: #cbd5e1;
-    --pf-border: rgba(255, 255, 255, 0.1);
+    --pf-bg: #0b0f17;
+    --pf-surface: #111622;
+    --pf-surface-elevated: #161d2d;
+    --pf-primary: #3b82f6;
+    --pf-signal: #10b981;
+    --pf-fg: #f1f5f9;
+    --pf-muted: #94a3b8;
+    --pf-border: #1e293b;
     background-color: var(--pf-bg);
     color: var(--pf-fg);
-    font-family: 'Archivo', ui-sans-serif, system-ui, sans-serif;
+    font-family: 'Barlow', ui-sans-serif, system-ui, sans-serif;
+    scrollbar-width: thin;
+    scrollbar-color: #334155 #0b0f17;
+}
+
+.portfolio-shell ::selection {
+    background-color: rgba(59, 130, 246, 0.35);
+    color: #f8fafc;
 }
 
 .portfolio-shell h1,
 .portfolio-shell h2,
 .portfolio-shell h3,
 .portfolio-shell .font-display {
-    font-family: 'Space Grotesk', ui-sans-serif, system-ui, sans-serif;
+    font-family: 'Barlow', ui-sans-serif, system-ui, sans-serif;
+    letter-spacing: -0.025em;
 }
 
-@keyframes pf-blob {
-    0%,
-    100% {
-        transform: translate3d(0, 0, 0) scale(1);
-    }
-    50% {
-        transform: translate3d(0, -18px, 0) scale(1.04);
-    }
-}
-
-.animate-pf-blob {
-    animation: pf-blob 9s ease-in-out infinite;
+.portfolio-shell .font-mono {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .animate-pf-blob,
-    .animate-bounce,
     .animate-pulse {
         animation: none !important;
     }

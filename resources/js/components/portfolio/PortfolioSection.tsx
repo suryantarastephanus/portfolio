@@ -33,40 +33,46 @@ export default function PortfolioSection({
     const visibleProjects = showAllProjects ? projects : projects.slice(0, 6);
 
     return (
-        <section id="portfolio" className="relative py-20 sm:py-24">
+        <section
+            id="portfolio"
+            className="relative border-b border-slate-800/80 py-16 sm:py-24"
+        >
             <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-                <div className="mb-10 text-center">
-                    <h2 className="font-display text-3xl font-bold tracking-tight bg-gradient-to-r from-[#6366f1] to-[#a855f7] bg-clip-text text-transparent sm:text-4xl">
-                        Portfolio Showcase
-                    </h2>
-                    <p className="mx-auto mt-3 max-w-2xl text-sm text-slate-300 sm:text-base">
-                        Jelajahi sistem produksi yang telah saya bangun, arsitektur
-                        teknologi yang digunakan, serta track kompetensi teknis.
-                    </p>
+                <div className="mb-10 flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+                    <div>
+                        <h2 className="font-display text-3xl font-bold tracking-tight text-slate-50 sm:text-4xl">
+                            Production Systems &amp; Stack
+                        </h2>
+                        <p className="mt-2 max-w-2xl text-sm text-slate-300 sm:text-base">
+                            Kumpulan sistem yang berjalan di produksi beserta
+                            galeri screenshot multi-role dan teknologi inti yang
+                            digunakan.
+                        </p>
+                    </div>
                 </div>
 
                 <Tabs.Root defaultValue="projects" className="w-full">
                     <Tabs.List
                         aria-label="Portfolio Categories"
-                        className="mx-auto mb-10 grid max-w-2xl grid-cols-3 gap-2 rounded-2xl border border-white/10 bg-[#0f1124]/80 p-1.5 backdrop-blur-xl"
+                        className="mb-8 inline-flex w-full flex-wrap gap-1 rounded-xl border border-slate-800 bg-[#111622] p-1 sm:w-auto"
                     >
                         <Tabs.Trigger
                             value="projects"
-                            className="flex cursor-pointer items-center justify-center gap-2 rounded-xl px-3 py-2.5 text-xs font-semibold text-slate-300 transition hover:text-white data-[state=active]:bg-gradient-to-r data-[state=active]:from-[#6366f1]/30 data-[state=active]:to-[#a855f7]/30 data-[state=active]:text-white data-[state=active]:border data-[state=active]:border-indigo-400/30 sm:text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400"
+                            className="flex flex-1 cursor-pointer items-center justify-center gap-2 rounded-lg px-4 py-2 text-xs font-semibold text-slate-400 transition hover:text-slate-100 data-[state=active]:bg-blue-600 data-[state=active]:text-white sm:flex-none sm:text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-400"
                         >
                             <Code className="h-4 w-4" aria-hidden="true" />
-                            <span>Projects ({projects.length})</span>
+                            <span>Systems ({projects.length})</span>
                         </Tabs.Trigger>
                         <Tabs.Trigger
                             value="certificates"
-                            className="flex cursor-pointer items-center justify-center gap-2 rounded-xl px-3 py-2.5 text-xs font-semibold text-slate-300 transition hover:text-white data-[state=active]:bg-gradient-to-r data-[state=active]:from-[#6366f1]/30 data-[state=active]:to-[#a855f7]/30 data-[state=active]:text-white data-[state=active]:border data-[state=active]:border-indigo-400/30 sm:text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400"
+                            className="flex flex-1 cursor-pointer items-center justify-center gap-2 rounded-lg px-4 py-2 text-xs font-semibold text-slate-400 transition hover:text-slate-100 data-[state=active]:bg-blue-600 data-[state=active]:text-white sm:flex-none sm:text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-400"
                         >
                             <Award className="h-4 w-4" aria-hidden="true" />
                             <span>Tracks ({certificates.length})</span>
                         </Tabs.Trigger>
                         <Tabs.Trigger
                             value="techstack"
-                            className="flex cursor-pointer items-center justify-center gap-2 rounded-xl px-3 py-2.5 text-xs font-semibold text-slate-300 transition hover:text-white data-[state=active]:bg-gradient-to-r data-[state=active]:from-[#6366f1]/30 data-[state=active]:to-[#a855f7]/30 data-[state=active]:text-white data-[state=active]:border data-[state=active]:border-indigo-400/30 sm:text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400"
+                            className="flex flex-1 cursor-pointer items-center justify-center gap-2 rounded-lg px-4 py-2 text-xs font-semibold text-slate-400 transition hover:text-slate-100 data-[state=active]:bg-blue-600 data-[state=active]:text-white sm:flex-none sm:text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-400"
                         >
                             <Boxes className="h-4 w-4" aria-hidden="true" />
                             <span>Tech Stack</span>
@@ -75,8 +81,12 @@ export default function PortfolioSection({
 
                     <Tabs.Content value="projects" className="focus:outline-none">
                         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-                            {visibleProjects.map((project) => (
-                                <ProjectCard key={project.id} project={project} />
+                            {visibleProjects.map((project, index) => (
+                                <ProjectCard
+                                    key={project.id}
+                                    project={project}
+                                    index={index}
+                                />
                             ))}
                         </div>
 
@@ -87,7 +97,7 @@ export default function PortfolioSection({
                                     onClick={() =>
                                         setShowAllProjects((prev) => !prev)
                                     }
-                                    className="inline-flex cursor-pointer items-center gap-2 rounded-xl border border-white/10 bg-white/5 px-5 py-2.5 text-sm font-medium text-slate-200 transition hover:border-indigo-400/40 hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400"
+                                    className="inline-flex cursor-pointer items-center gap-2 rounded-lg border border-slate-700 bg-[#111622] px-5 py-2.5 text-sm font-medium text-slate-200 transition hover:border-slate-500 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-400"
                                 >
                                     <span>
                                         {showAllProjects
@@ -118,10 +128,10 @@ export default function PortfolioSection({
                             {certificates.map((cert) => (
                                 <div
                                     key={cert.id}
-                                    className="overflow-hidden rounded-2xl border border-white/10 bg-[#0f1124]/75 p-5 backdrop-blur-lg transition hover:border-purple-400/40"
+                                    className="overflow-hidden rounded-xl border border-slate-800 bg-[#111622] p-5 transition hover:border-slate-600"
                                 >
                                     {cert.image_path && (
-                                        <div className="aspect-[16/9] overflow-hidden rounded-xl border border-white/10 bg-[#030014]">
+                                        <div className="aspect-[16/9] overflow-hidden rounded-lg border border-slate-800 bg-[#0b0f17]">
                                             <img
                                                 src={cert.image_path}
                                                 alt={cert.title}
@@ -131,10 +141,10 @@ export default function PortfolioSection({
                                         </div>
                                     )}
                                     <div className="mt-4">
-                                        <span className="font-mono text-xs text-indigo-300">
+                                        <span className="font-mono text-xs text-blue-400">
                                             {cert.issuer} · {cert.issued_at}
                                         </span>
-                                        <h3 className="mt-1 font-display text-base font-semibold text-white">
+                                        <h3 className="mt-1 font-display text-base font-bold text-slate-100">
                                             {cert.title}
                                         </h3>
                                     </div>
@@ -151,12 +161,12 @@ export default function PortfolioSection({
                             {TECH_STACK_ITEMS.map((item) => (
                                 <div
                                     key={item.name}
-                                    className="group rounded-2xl border border-white/10 bg-[#0f1124]/75 p-5 text-center backdrop-blur-lg transition hover:-translate-y-0.5 hover:border-indigo-400/40 hover:bg-[#0f1124]"
+                                    className="rounded-xl border border-slate-800 bg-[#111622] p-4 transition hover:border-slate-600"
                                 >
-                                    <p className="font-display text-base font-semibold text-white group-hover:text-indigo-300">
+                                    <p className="font-display text-base font-bold text-slate-100">
                                         {item.name}
                                     </p>
-                                    <p className="mt-1 text-xs text-slate-400">
+                                    <p className="mt-1 font-mono text-xs text-slate-400">
                                         {item.category}
                                     </p>
                                 </div>

@@ -50,13 +50,13 @@ export default function ContactSection({ comments }: ContactSectionProps) {
     };
 
     return (
-        <section id="contact" className="relative py-20 sm:py-24">
+        <section id="contact" className="relative py-16 sm:py-24">
             <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-                <div className="mb-12 text-center">
-                    <h2 className="font-display text-3xl font-bold tracking-tight bg-gradient-to-r from-[#6366f1] to-[#a855f7] bg-clip-text text-transparent sm:text-4xl">
+                <div className="mb-10">
+                    <h2 className="font-display text-3xl font-bold tracking-tight text-slate-50 sm:text-4xl">
                         Contact &amp; Discussion
                     </h2>
-                    <p className="mx-auto mt-3 max-w-xl text-sm text-slate-300 sm:text-base">
+                    <p className="mt-2 max-w-xl text-sm text-slate-300 sm:text-base">
                         Punya kebutuhan sistem, konsultasi QA, atau kolaborasi?
                         Kirim pesan langsung atau tinggalkan catatan di papan
                         komentar.
@@ -65,17 +65,17 @@ export default function ContactSection({ comments }: ContactSectionProps) {
 
                 <div className="grid gap-8 lg:grid-cols-12">
                     {/* Contact Form */}
-                    <div className="rounded-2xl border border-white/10 bg-[#0f1124]/80 p-6 backdrop-blur-xl sm:p-8 lg:col-span-5">
-                        <div className="mb-6 flex items-center gap-3">
-                            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-indigo-500/20 text-indigo-300">
+                    <div className="rounded-xl border border-slate-800 bg-[#111622] p-6 sm:p-8 lg:col-span-5">
+                        <div className="mb-6 flex items-center gap-3 border-b border-slate-800 pb-4">
+                            <div className="flex h-10 w-10 items-center justify-center rounded-lg border border-slate-700 bg-[#0b0f17] text-blue-400">
                                 <Mail className="h-5 w-5" aria-hidden="true" />
                             </div>
                             <div>
-                                <h3 className="font-display text-xl font-bold text-white">
-                                    Get in Touch
+                                <h3 className="font-display text-lg font-bold text-slate-100">
+                                    Send a Message
                                 </h3>
-                                <p className="text-xs text-slate-400">
-                                    Tersimpan langsung ke Neon PostgreSQL
+                                <p className="font-mono text-[11px] text-slate-400">
+                                    Direct to Neon PostgreSQL
                                 </p>
                             </div>
                         </div>
@@ -100,7 +100,7 @@ export default function ContactSection({ comments }: ContactSectionProps) {
                                         )
                                     }
                                     placeholder="Nama lengkap Anda"
-                                    className="w-full rounded-xl border border-white/10 bg-white/5 px-4 py-2.5 text-sm text-white placeholder-slate-400 transition focus:border-indigo-400 focus:outline-none focus:ring-2 focus:ring-indigo-400/30"
+                                    className="w-full rounded-lg border border-slate-700 bg-[#0b0f17] px-3.5 py-2.5 text-sm text-slate-100 placeholder-slate-500 transition focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/30"
                                 />
                                 {contactForm.errors.name && (
                                     <p className="mt-1 text-xs text-rose-400">
@@ -128,7 +128,7 @@ export default function ContactSection({ comments }: ContactSectionProps) {
                                         )
                                     }
                                     placeholder="nama@perusahaan.com"
-                                    className="w-full rounded-xl border border-white/10 bg-white/5 px-4 py-2.5 text-sm text-white placeholder-slate-400 transition focus:border-indigo-400 focus:outline-none focus:ring-2 focus:ring-indigo-400/30"
+                                    className="w-full rounded-lg border border-slate-700 bg-[#0b0f17] px-3.5 py-2.5 text-sm text-slate-100 placeholder-slate-500 transition focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/30"
                                 />
                                 {contactForm.errors.email && (
                                     <p className="mt-1 text-xs text-rose-400">
@@ -156,7 +156,7 @@ export default function ContactSection({ comments }: ContactSectionProps) {
                                         )
                                     }
                                     placeholder="Ceritakan kebutuhan proyek Anda..."
-                                    className="w-full resize-none rounded-xl border border-white/10 bg-white/5 px-4 py-2.5 text-sm text-white placeholder-slate-400 transition focus:border-indigo-400 focus:outline-none focus:ring-2 focus:ring-indigo-400/30"
+                                    className="w-full resize-none rounded-lg border border-slate-700 bg-[#0b0f17] px-3.5 py-2.5 text-sm text-slate-100 placeholder-slate-500 transition focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/30"
                                 />
                                 {contactForm.errors.message && (
                                     <p className="mt-1 text-xs text-rose-400">
@@ -168,7 +168,7 @@ export default function ContactSection({ comments }: ContactSectionProps) {
                             <button
                                 type="submit"
                                 disabled={contactForm.processing}
-                                className="inline-flex w-full cursor-pointer items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-[#6366f1] to-[#a855f7] px-5 py-3 text-sm font-semibold text-white shadow-lg shadow-indigo-500/25 transition hover:opacity-95 disabled:opacity-60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400"
+                                className="inline-flex w-full cursor-pointer items-center justify-center gap-2 rounded-lg bg-blue-600 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-blue-500 disabled:opacity-60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-400"
                             >
                                 <Send className="h-4 w-4" aria-hidden="true" />
                                 <span>
@@ -190,30 +190,28 @@ export default function ContactSection({ comments }: ContactSectionProps) {
                         </form>
                     </div>
 
-                    {/* Comments Board */}
-                    <div className="rounded-2xl border border-white/10 bg-[#0f1124]/80 p-6 backdrop-blur-xl sm:p-8 lg:col-span-7">
-                        <div className="mb-6 flex items-center justify-between">
-                            <div className="flex items-center gap-3">
-                                <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-purple-500/20 text-purple-300">
-                                    <MessageSquare
-                                        className="h-5 w-5"
-                                        aria-hidden="true"
-                                    />
-                                </div>
-                                <div>
-                                    <h3 className="font-display text-xl font-bold text-white">
-                                        Comments ({comments.length})
-                                    </h3>
-                                    <p className="text-xs text-slate-400">
-                                        Diskusi &amp; feedback pengunjung
-                                    </p>
-                                </div>
+                    {/* Comments Ledger */}
+                    <div className="rounded-xl border border-slate-800 bg-[#111622] p-6 sm:p-8 lg:col-span-7">
+                        <div className="mb-6 flex items-center gap-3 border-b border-slate-800 pb-4">
+                            <div className="flex h-10 w-10 items-center justify-center rounded-lg border border-slate-700 bg-[#0b0f17] text-emerald-400">
+                                <MessageSquare
+                                    className="h-5 w-5"
+                                    aria-hidden="true"
+                                />
+                            </div>
+                            <div>
+                                <h3 className="font-display text-lg font-bold text-slate-100">
+                                    Public Ledger ({comments.length})
+                                </h3>
+                                <p className="font-mono text-[11px] text-slate-400">
+                                    Diskusi &amp; feedback pengunjung
+                                </p>
                             </div>
                         </div>
 
                         <form
                             onSubmit={submitComment}
-                            className="mb-6 space-y-3 rounded-xl border border-white/10 bg-white/[0.03] p-4"
+                            className="mb-6 space-y-3 rounded-lg border border-slate-800 bg-[#0b0f17] p-4"
                         >
                             <div className="grid gap-3 sm:grid-cols-3">
                                 <div className="sm:col-span-1">
@@ -235,7 +233,7 @@ export default function ContactSection({ comments }: ContactSectionProps) {
                                             )
                                         }
                                         placeholder="Nama Anda"
-                                        className="w-full rounded-lg border border-white/10 bg-white/5 px-3 py-2 text-sm text-white placeholder-slate-400 focus:border-indigo-400 focus:outline-none"
+                                        className="w-full rounded-lg border border-slate-700 bg-[#111622] px-3 py-2 text-sm text-slate-100 placeholder-slate-500 focus:border-blue-500 focus:outline-none"
                                     />
                                 </div>
                                 <div className="sm:col-span-2">
@@ -257,7 +255,7 @@ export default function ContactSection({ comments }: ContactSectionProps) {
                                             )
                                         }
                                         placeholder="Tulis komentar atau feedback..."
-                                        className="w-full rounded-lg border border-white/10 bg-white/5 px-3 py-2 text-sm text-white placeholder-slate-400 focus:border-indigo-400 focus:outline-none"
+                                        className="w-full rounded-lg border border-slate-700 bg-[#111622] px-3 py-2 text-sm text-slate-100 placeholder-slate-500 focus:border-blue-500 focus:outline-none"
                                     />
                                 </div>
                             </div>
@@ -265,7 +263,7 @@ export default function ContactSection({ comments }: ContactSectionProps) {
                                 <button
                                     type="submit"
                                     disabled={commentForm.processing}
-                                    className="inline-flex cursor-pointer items-center gap-1.5 rounded-lg border border-indigo-400/30 bg-indigo-500/20 px-4 py-1.5 text-xs font-semibold text-indigo-200 transition hover:bg-indigo-500/30 disabled:opacity-60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400"
+                                    className="inline-flex cursor-pointer items-center gap-1.5 rounded-lg border border-slate-700 bg-[#111622] px-4 py-1.5 text-xs font-semibold text-slate-100 transition hover:border-blue-500 hover:bg-blue-600 disabled:opacity-60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-400"
                                 >
                                     <Send
                                         className="h-3.5 w-3.5"
@@ -280,25 +278,25 @@ export default function ContactSection({ comments }: ContactSectionProps) {
                             {comments.map((comment) => (
                                 <div
                                     key={comment.id}
-                                    className={`rounded-xl border p-4 transition ${
+                                    className={`rounded-lg border p-4 ${
                                         comment.is_pinned
-                                            ? 'border-indigo-400/35 bg-indigo-500/10'
-                                            : 'border-white/10 bg-white/[0.03]'
+                                            ? 'border-blue-500/40 bg-blue-500/5'
+                                            : 'border-slate-800 bg-[#0b0f17]'
                                     }`}
                                 >
                                     <div className="flex items-center justify-between gap-2">
                                         <div className="flex items-center gap-2">
-                                            <span className="flex h-7 w-7 items-center justify-center rounded-full bg-white/10 text-indigo-300">
+                                            <span className="flex h-7 w-7 items-center justify-center rounded border border-slate-700 bg-[#111622] text-blue-400">
                                                 <User
                                                     className="h-3.5 w-3.5"
                                                     aria-hidden="true"
                                                 />
                                             </span>
-                                            <span className="font-display text-sm font-semibold text-white">
+                                            <span className="font-display text-sm font-bold text-slate-100">
                                                 {comment.author_name}
                                             </span>
                                             {comment.is_pinned && (
-                                                <span className="inline-flex items-center gap-1 rounded-full bg-indigo-500/25 px-2 py-0.5 text-[10px] font-semibold text-indigo-200">
+                                                <span className="inline-flex items-center gap-1 rounded border border-blue-500/30 bg-blue-500/15 px-2 py-0.5 font-mono text-[10px] font-semibold text-blue-300">
                                                     <Pin
                                                         className="h-2.5 w-2.5"
                                                         aria-hidden="true"

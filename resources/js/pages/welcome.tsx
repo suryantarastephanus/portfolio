@@ -27,13 +27,13 @@ export default function Welcome({
     stats,
 }: WelcomeProps) {
     return (
-        <div className="portfolio-shell relative min-h-screen overflow-x-hidden selection:bg-indigo-500/30 selection:text-white">
-            <Head title="Teten.dev — Full-Stack, QA & Cloud Systems Engineer" />
+        <div className="portfolio-shell relative min-h-screen overflow-x-hidden">
+            <Head title="Teten.dev — Full-Stack Systems & QA Engineer" />
             <AnimatedBackground />
             <Navbar />
 
             <main className="relative z-10">
-                <HeroSection />
+                <HeroSection projects={projects} />
                 <AboutSection stats={stats} />
                 <PortfolioSection
                     projects={projects}
