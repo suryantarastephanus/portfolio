@@ -184,6 +184,34 @@ class PortfolioSeeder extends Seeder
                 'sort_order' => 5,
                 'is_featured' => true,
             ],
+            [
+                'slug' => 'ark-consults',
+                'title' => 'ARK Consults — Company Profile',
+                'subtitle' => 'Website Company Profile Firma Konsultan Manajemen (Full Vibe Coding)',
+                'category' => 'Company Profile',
+                'pillars' => ['Vibe Coding', 'Hosting Technology'],
+                'description' => 'Website company profile modern untuk firma konsultan manajemen ARK Consults (Jakarta) yang dibangun sepenuhnya dengan pendekatan Full Vibe Coding. Menampilkan 7 halaman terstruktur (Home, About, Services, Industries, Life Cycle, Use Cases, Contact), katalog 12 layanan konsultasi, cakupan 14+ sektor industri, studi kasus nyata, serta integrasi EmailJS, reCAPTCHA, dan Google Analytics 4.',
+                'features' => [
+                    'Desain editorial bertema Navy & Gold dengan tipografi Cormorant Garamond & Inter',
+                    '7 halaman multi-rute lengkap: Home, About, Services, Industries, Life Cycle, Use Cases, & Contact',
+                    'Katalog interaktif 12 layanan konsultasi manajemen (Strategy, Digital Transformation, SS0T, Tax, hingga Fund Management)',
+                    'Showcase 14+ sektor industri & studi kasus nyata (Telecommunication, Energy Utility, Agribusiness)',
+                    'Integrasi formulir kontak EmailJS, proteksi reCAPTCHA, Google Analytics 4, & SEO JSON-LD',
+                    'Deployment produksi dengan security headers ketat (HSTS, X-Frame-Options: DENY, Content Security Policy)',
+                ],
+                'tech_stack' => ['React', 'TypeScript', 'Vite', 'Tailwind CSS', 'Lucide Icons', 'EmailJS', 'GA4', 'Hostinger'],
+                'live_url' => 'https://arkconsults.com/',
+                'repo_url' => null,
+                'thumbnail_path' => '/images/projects/arkconsults/landing.png',
+                'screenshots' => [
+                    ['src' => '/images/projects/arkconsults/landing.png', 'label' => 'Homepage & Hero Section', 'role' => 'Public'],
+                    ['src' => '/images/projects/arkconsults/about.png', 'label' => 'About Us & Vision Mission', 'role' => 'Public'],
+                    ['src' => '/images/projects/arkconsults/services.png', 'label' => 'Katalog 12 Layanan Konsultasi', 'role' => 'Public'],
+                ],
+                'status' => 'Live Production',
+                'sort_order' => 6,
+                'is_featured' => true,
+            ],
         ];
 
         foreach ($projects as $data) {

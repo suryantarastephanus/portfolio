@@ -14,15 +14,14 @@ test('home page renders seeded portfolio projects and comments', function (): vo
     $response = $this->get('/');
 
     $response->assertOk();
-    expect(Project::count())->toBe(5);
+    expect(Project::count())->toBe(6);
 });
 
 test('project detail page renders for seeded project slug', function (): void {
     $this->seed(PortfolioSeeder::class);
 
-    $response = $this->get('/projects/waroeng-pos');
-
-    $response->assertOk();
+    $this->get('/projects/waroeng-pos')->assertOk();
+    $this->get('/projects/ark-consults')->assertOk();
 });
 
 test('visitor can post a public comment', function (): void {
