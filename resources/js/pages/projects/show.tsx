@@ -13,6 +13,7 @@ import {
     Images,
     Layers,
     Maximize2,
+    PlayCircle,
     X,
 } from 'lucide-react';
 import { useMemo, useState } from 'react';
@@ -217,6 +218,37 @@ export default function ProjectShow({
                         </div>
                     </div>
                 </div>
+
+                {/* Lightweight Demo Video */}
+                {project.video_path && (
+                    <section className="mt-16 border-t border-slate-800 pt-10">
+                        <div className="mb-6 flex flex-wrap items-center justify-between gap-4">
+                            <div className="flex items-center gap-2.5">
+                                <PlayCircle
+                                    className="h-5 w-5 text-blue-400"
+                                    aria-hidden="true"
+                                />
+                                <h2 className="font-display text-2xl font-bold text-slate-50">
+                                    Automation Workflow Demo
+                                </h2>
+                            </div>
+                            <span className="rounded border border-slate-700 bg-[#111622] px-2.5 py-1 font-mono text-[11px] text-slate-400">
+                                2x Speed · Sensitive Data Blurred · Bandwidth-Optimized
+                            </span>
+                        </div>
+
+                        <div className="overflow-hidden rounded-xl border border-slate-800 bg-[#111622] p-3">
+                            <video
+                                src={project.video_path}
+                                poster={project.thumbnail_path ?? undefined}
+                                controls
+                                preload="metadata"
+                                playsInline
+                                className="w-full rounded-lg border border-slate-800 bg-[#0b0f17]"
+                            />
+                        </div>
+                    </section>
+                )}
 
                 {/* Interactive Multi-Role Screenshot Gallery */}
                 {screenshots.length > 0 && (

@@ -212,6 +212,36 @@ class PortfolioSeeder extends Seeder
                 'sort_order' => 6,
                 'is_featured' => true,
             ],
+            [
+                'slug' => 'digistrike-uivision',
+                'title' => 'Digistrike IT Support Tools & Ui.Vision RPA',
+                'subtitle' => 'Suite Tool Support IT & Otomatisasi Browser Multi-Tab Berbasis Ui.Vision RPA + XModules v2',
+                'category' => 'IT Support & RPA',
+                'pillars' => ['Vibe Coding', 'QA Engineering', 'Hosting Technology'],
+                'description' => 'Ekosistem tool internal IT Support (Digistrike) yang dipadukan dengan skrip otomatisasi browser Ui.Vision RPA (V10+ & XModules Hard-Drive Storage). Mempercepat verifikasi pergantian nomor, pengecekan fraud lintas 8 dashboard analitik & portal admin, normalisasi format nomor HP, hingga automasi klaim & approval cashback secara terverifikasi.',
+                'features' => [
+                    'Ui.Vision RPA + XModules v2 (Hard-Drive Storage) dengan 9 skrip macro modular (macros/mcp/*.js)',
+                    'Otomatisasi Ganti Nomor (nomor_lama_ke_nomor_baru_v1.5.js) lintas 4 situs & verifikasi badge Ui.Vision: Verified sebelum update DB',
+                    'Otomatisasi Fraud Check (sinde_badak_fraud_check_v1.5.js) across 8 dashboard PSB Tracing Full, blocked redeem, & member',
+                    'Otomatisasi Cashback & Batch Approval (cek_cb_v1.2.js, make_cb_v1.2.js, approved_v1.0.js, sinde_badak_cashback_v3.2.js)',
+                    'Shared Auto-Login & Error Handler (_sinde_auth_v1.2.js & sinde_login_v1.0.js) dengan local datasource credential template',
+                    'Suite Web Tools (Check Ganti Nomor, Check Fraud, Checker v3, GFPRJ v1, Guide, & One-Click ZIP Script Downloader)',
+                ],
+                'tech_stack' => ['Ui.Vision RPA', 'XModules v2', 'JavaScript Macros', 'HTML5 / Vanilla JS', 'Python HTTP Server', 'JSON Builder', 'CSV Export'],
+                'live_url' => 'https://dgs.umkaem.my.id/',
+                'repo_url' => null,
+                'thumbnail_path' => '/images/projects/digistrike-uivision/uivision_ganti_nomor_blurred.png',
+                'video_path' => '/videos/projects/digistrike-uivision-demo.mp4',
+                'screenshots' => [
+                    ['src' => '/images/projects/digistrike-uivision/uivision_ganti_nomor_blurred.png', 'label' => 'Verifikasi Ui.Vision & Konfirmasi Update DB (Blurred)', 'role' => 'Ui.Vision RPA'],
+                    ['src' => '/images/projects/digistrike-uivision/uivision_macro_run_blurred.png', 'label' => 'Eksekusi Macro & Daftar 9 Script RPA (Blurred)', 'role' => 'Ui.Vision RPA'],
+                    ['src' => '/images/projects/digistrike-uivision/index.png', 'label' => 'Portal Index Digistrike IT Support Tools', 'role' => 'Web Tools'],
+                    ['src' => '/images/projects/digistrike-uivision/guide_uivision.png', 'label' => 'Panduan Instalasi Ui.Vision & XModules v2', 'role' => 'Documentation'],
+                ],
+                'status' => 'Live Production',
+                'sort_order' => 7,
+                'is_featured' => true,
+            ],
         ];
 
         foreach ($projects as $data) {

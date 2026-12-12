@@ -18,6 +18,7 @@ class Project extends Model
         'live_url',
         'repo_url',
         'thumbnail_path',
+        'video_path',
         'screenshots',
         'status',
         'sort_order',

@@ -17,6 +17,7 @@ export interface Project {
     live_url: string | null;
     repo_url: string | null;
     thumbnail_path: string | null;
+    video_path: string | null;
     screenshots: ProjectScreenshot[] | null;
     status: string;
     sort_order: number;

@@ -14,7 +14,7 @@ test('home page renders seeded portfolio projects and comments', function (): vo
     $response = $this->get('/');
 
     $response->assertOk();
-    expect(Project::count())->toBe(6);
+    expect(Project::count())->toBe(7);
 });
 
 test('project detail page renders for seeded project slug', function (): void {
@@ -22,6 +22,7 @@ test('project detail page renders for seeded project slug', function (): void {
 
     $this->get('/projects/waroeng-pos')->assertOk();
     $this->get('/projects/ark-consults')->assertOk();
+    $this->get('/projects/digistrike-uivision')->assertOk();
 });
 
 test('visitor can post a public comment', function (): void {
