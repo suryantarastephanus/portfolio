@@ -60,14 +60,14 @@ export default function ProjectShow({
                 <div className="mb-8 flex flex-wrap items-center gap-3 text-sm">
                     <Link
                         href="/"
-                        className="inline-flex cursor-pointer items-center gap-2 rounded-lg border border-slate-700 bg-[#111622] px-3.5 py-2 font-medium text-slate-200 transition hover:border-slate-500 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-400"
+                        className="inline-flex min-h-[40px] shrink-0 cursor-pointer items-center gap-2 rounded-lg border border-slate-700 bg-[#111622] px-3.5 py-2 font-medium text-slate-200 transition hover:border-slate-500 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-400"
                     >
-                        <ArrowLeft className="h-4 w-4" aria-hidden="true" />
+                        <ArrowLeft className="h-4 w-4 shrink-0" aria-hidden="true" />
                         <span>Back</span>
                     </Link>
-                    <div className="flex items-center gap-1.5 font-mono text-xs text-slate-400">
-                        <span>Systems</span>
-                        <ChevronRight className="h-4 w-4" aria-hidden="true" />
+                    <div className="flex min-w-0 flex-1 items-center gap-1.5 font-mono text-xs text-slate-400">
+                        <span className="shrink-0">Systems</span>
+                        <ChevronRight className="h-4 w-4 shrink-0" aria-hidden="true" />
                         <span className="truncate font-semibold text-slate-200">
                             {project.title}
                         </span>

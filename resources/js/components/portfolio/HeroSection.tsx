@@ -102,11 +102,11 @@ export default function HeroSection({ projects }: HeroSectionProps) {
                                 </span>
                             </div>
 
-                            {/* Selector Strip for 5 Live Systems */}
+                            {/* Selector Grid (2 rows on desktop) */}
                             <div
                                 role="tablist"
                                 aria-label="Pilih sistem untuk diinspeksi"
-                                className="flex overflow-x-auto border-b border-slate-800 bg-[#0e131e]"
+                                className="grid grid-cols-2 border-b border-slate-800 bg-[#0e131e] sm:grid-cols-4"
                             >
                                 {projects.map((proj, idx) => {
                                     const selected = idx === activeIndex;
@@ -117,16 +117,16 @@ export default function HeroSection({ projects }: HeroSectionProps) {
                                             role="tab"
                                             aria-selected={selected}
                                             onClick={() => setActiveIndex(idx)}
-                                            className={`shrink-0 cursor-pointer border-r border-slate-800 px-3.5 py-2.5 text-left transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-blue-500 ${
+                                            className={`min-w-0 cursor-pointer border-r border-b border-slate-800 px-3 py-2.5 text-left transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-blue-500 ${
                                                 selected
-                                                    ? 'border-b-2 border-b-blue-500 bg-[#161d2d] text-white'
+                                                    ? 'bg-[#161d2d] text-white shadow-[inset_0_-2px_0_0_#3b82f6]'
                                                     : 'text-slate-400 hover:bg-[#131926] hover:text-slate-200'
                                             }`}
                                         >
                                             <span className="block font-mono text-[10px] text-slate-400">
-                                                0{idx + 1}
+                                                {String(idx + 1).padStart(2, '0')}
                                             </span>
-                                            <span className="block max-w-[130px] truncate text-xs font-semibold">
+                                            <span className="block truncate text-xs font-semibold">
                                                 {proj.title.split('—')[0].split('(')[0].trim()}
                                             </span>
                                         </button>
