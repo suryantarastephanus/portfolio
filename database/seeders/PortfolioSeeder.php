@@ -228,7 +228,7 @@ class PortfolioSeeder extends Seeder
                     'Suite Web Tools (Check Ganti Nomor, Check Fraud, Checker v3, GFPRJ v1, Guide, & One-Click ZIP Script Downloader)',
                 ],
                 'tech_stack' => ['Ui.Vision RPA', 'XModules v2', 'JavaScript Macros', 'HTML5 / Vanilla JS', 'Python HTTP Server', 'JSON Builder', 'CSV Export'],
-                'live_url' => 'https://dgs.umkaem.my.id/',
+                'live_url' => null,
                 'repo_url' => null,
                 'thumbnail_path' => '/images/projects/digistrike-uivision/uivision_ganti_nomor_blurred.png',
                 'video_path' => '/videos/projects/digistrike-uivision-demo.mp4',
