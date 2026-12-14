@@ -5,13 +5,13 @@ import Footer from '@/components/portfolio/Footer';
 import HeroSection from '@/components/portfolio/HeroSection';
 import Navbar from '@/components/portfolio/Navbar';
 import PortfolioSection from '@/components/portfolio/PortfolioSection';
+import SeoHead from '@/components/SeoHead';
 import type {
     Certificate,
     PortfolioComment,
     PortfolioStats,
     Project,
 } from '@/types/portfolio';
-import { Head } from '@inertiajs/react';
 
 interface WelcomeProps {
     projects: Project[];
@@ -28,7 +28,11 @@ export default function Welcome({
 }: WelcomeProps) {
     return (
         <div className="portfolio-shell relative min-h-screen overflow-x-hidden">
-            <Head title="Teten.dev — Full-Stack Systems & QA Engineer" />
+            <SeoHead
+                title="Teten.dev — Full-Stack Systems & QA Engineer"
+                description="Portfolio Suryantara Stephanus (Teten), Full-Stack & QA Engineer. Merancang, menguji, dan mengelola aplikasi Laravel, React, POS, properti AI, dan cloud."
+                keywords="Suryantara Stephanus, Teten, Teten.dev, Full-Stack Developer, QA Engineer, Laravel, React, Inertia, Cloud Infrastructure, Portfolio"
+            />
             <AnimatedBackground />
             <Navbar />
 

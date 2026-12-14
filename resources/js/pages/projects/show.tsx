@@ -1,7 +1,8 @@
 import AnimatedBackground from '@/components/portfolio/AnimatedBackground';
 import Footer from '@/components/portfolio/Footer';
+import SeoHead from '@/components/SeoHead';
 import type { Project, ProjectScreenshot } from '@/types/portfolio';
-import { Head, Link } from '@inertiajs/react';
+import { Link } from '@inertiajs/react';
 import * as Dialog from '@radix-ui/react-dialog';
 import {
     ArrowLeft,
@@ -50,9 +51,32 @@ export default function ProjectShow({
         return screenshots.filter((s) => s.role === activeRole);
     }, [activeRole, screenshots]);
 
+    const seoDescription = (() => {
+        const raw = project.subtitle
+            ? `${project.subtitle} — ${project.description}`
+            : project.description;
+        return raw.length > 157 ? `${raw.slice(0, 154).trimEnd()}...` : raw;
+    })();
+
+    const seoKeywords = [
+        project.title,
+        project.category,
+        ...(project.tech_stack ?? []),
+        'Teten.dev',
+        'Portfolio',
+    ]
+        .filter(Boolean)
+        .join(', ');
+
     return (
         <div className="portfolio-shell relative min-h-screen overflow-x-hidden">
-            <Head title={`${project.title} — Teten.dev`} />
+            <SeoHead
+                title={`${project.title} — Teten.dev`}
+                description={seoDescription}
+                keywords={seoKeywords}
+                ogType="article"
+                ogImage={project.thumbnail_path ?? undefined}
+            />
             <AnimatedBackground />
 
             <main className="relative z-10 mx-auto max-w-6xl px-4 py-10 sm:px-6 lg:px-8 lg:py-14">

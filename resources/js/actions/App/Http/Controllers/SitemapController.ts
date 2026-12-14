@@ -1,73 +1,73 @@
 import { queryParams, type RouteQueryOptions, type RouteDefinition, type RouteFormDefinition } from './../../../../wayfinder'
 /**
-* @see \App\Http\Controllers\SitemapController::__invoke
+* @see \App\Http\Controllers\SitemapController::index
  * @see app/Http/Controllers/SitemapController.php:11
  * @route '/sitemap.xml'
  */
-const SitemapController = (options?: RouteQueryOptions): RouteDefinition<'get'> => ({
-    url: SitemapController.url(options),
+export const index = (options?: RouteQueryOptions): RouteDefinition<'get'> => ({
+    url: index.url(options),
     method: 'get',
 })
 
-SitemapController.definition = {
+index.definition = {
     methods: ["get","head"],
     url: '/sitemap.xml',
 } satisfies RouteDefinition<["get","head"]>
 
 /**
-* @see \App\Http\Controllers\SitemapController::__invoke
+* @see \App\Http\Controllers\SitemapController::index
  * @see app/Http/Controllers/SitemapController.php:11
  * @route '/sitemap.xml'
  */
-SitemapController.url = (options?: RouteQueryOptions) => {
-    return SitemapController.definition.url + queryParams(options)
+index.url = (options?: RouteQueryOptions) => {
+    return index.definition.url + queryParams(options)
 }
 
 /**
-* @see \App\Http\Controllers\SitemapController::__invoke
+* @see \App\Http\Controllers\SitemapController::index
  * @see app/Http/Controllers/SitemapController.php:11
  * @route '/sitemap.xml'
  */
-SitemapController.get = (options?: RouteQueryOptions): RouteDefinition<'get'> => ({
-    url: SitemapController.url(options),
+index.get = (options?: RouteQueryOptions): RouteDefinition<'get'> => ({
+    url: index.url(options),
     method: 'get',
 })
 /**
-* @see \App\Http\Controllers\SitemapController::__invoke
+* @see \App\Http\Controllers\SitemapController::index
  * @see app/Http/Controllers/SitemapController.php:11
  * @route '/sitemap.xml'
  */
-SitemapController.head = (options?: RouteQueryOptions): RouteDefinition<'head'> => ({
-    url: SitemapController.url(options),
+index.head = (options?: RouteQueryOptions): RouteDefinition<'head'> => ({
+    url: index.url(options),
     method: 'head',
 })
 
     /**
-* @see \App\Http\Controllers\SitemapController::__invoke
+* @see \App\Http\Controllers\SitemapController::index
  * @see app/Http/Controllers/SitemapController.php:11
  * @route '/sitemap.xml'
  */
-    const SitemapControllerForm = (options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
-        action: SitemapController.url(options),
+    const indexForm = (options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
+        action: index.url(options),
         method: 'get',
     })
 
             /**
-* @see \App\Http\Controllers\SitemapController::__invoke
+* @see \App\Http\Controllers\SitemapController::index
  * @see app/Http/Controllers/SitemapController.php:11
  * @route '/sitemap.xml'
  */
-        SitemapControllerForm.get = (options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
-            action: SitemapController.url(options),
+        indexForm.get = (options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
+            action: index.url(options),
             method: 'get',
         })
             /**
-* @see \App\Http\Controllers\SitemapController::__invoke
+* @see \App\Http\Controllers\SitemapController::index
  * @see app/Http/Controllers/SitemapController.php:11
  * @route '/sitemap.xml'
  */
-        SitemapControllerForm.head = (options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
-            action: SitemapController.url({
+        indexForm.head = (options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
+            action: index.url({
                         [options?.mergeQuery ? 'mergeQuery' : 'query']: {
                             _method: 'HEAD',
                             ...(options?.query ?? options?.mergeQuery ?? {}),
@@ -76,5 +76,85 @@ SitemapController.head = (options?: RouteQueryOptions): RouteDefinition<'head'> 
             method: 'get',
         })
     
-    SitemapController.form = SitemapControllerForm
+    index.form = indexForm
+/**
+* @see \App\Http\Controllers\SitemapController::robots
+ * @see app/Http/Controllers/SitemapController.php:55
+ * @route '/robots.txt'
+ */
+export const robots = (options?: RouteQueryOptions): RouteDefinition<'get'> => ({
+    url: robots.url(options),
+    method: 'get',
+})
+
+robots.definition = {
+    methods: ["get","head"],
+    url: '/robots.txt',
+} satisfies RouteDefinition<["get","head"]>
+
+/**
+* @see \App\Http\Controllers\SitemapController::robots
+ * @see app/Http/Controllers/SitemapController.php:55
+ * @route '/robots.txt'
+ */
+robots.url = (options?: RouteQueryOptions) => {
+    return robots.definition.url + queryParams(options)
+}
+
+/**
+* @see \App\Http\Controllers\SitemapController::robots
+ * @see app/Http/Controllers/SitemapController.php:55
+ * @route '/robots.txt'
+ */
+robots.get = (options?: RouteQueryOptions): RouteDefinition<'get'> => ({
+    url: robots.url(options),
+    method: 'get',
+})
+/**
+* @see \App\Http\Controllers\SitemapController::robots
+ * @see app/Http/Controllers/SitemapController.php:55
+ * @route '/robots.txt'
+ */
+robots.head = (options?: RouteQueryOptions): RouteDefinition<'head'> => ({
+    url: robots.url(options),
+    method: 'head',
+})
+
+    /**
+* @see \App\Http\Controllers\SitemapController::robots
+ * @see app/Http/Controllers/SitemapController.php:55
+ * @route '/robots.txt'
+ */
+    const robotsForm = (options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
+        action: robots.url(options),
+        method: 'get',
+    })
+
+            /**
+* @see \App\Http\Controllers\SitemapController::robots
+ * @see app/Http/Controllers/SitemapController.php:55
+ * @route '/robots.txt'
+ */
+        robotsForm.get = (options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
+            action: robots.url(options),
+            method: 'get',
+        })
+            /**
+* @see \App\Http\Controllers\SitemapController::robots
+ * @see app/Http/Controllers/SitemapController.php:55
+ * @route '/robots.txt'
+ */
+        robotsForm.head = (options?: RouteQueryOptions): RouteFormDefinition<'get'> => ({
+            action: robots.url({
+                        [options?.mergeQuery ? 'mergeQuery' : 'query']: {
+                            _method: 'HEAD',
+                            ...(options?.query ?? options?.mergeQuery ?? {}),
+                        }
+                    }),
+            method: 'get',
+        })
+    
+    robots.form = robotsForm
+const SitemapController = { index, robots }
+
 export default SitemapController

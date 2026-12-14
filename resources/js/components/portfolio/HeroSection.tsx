@@ -28,7 +28,7 @@ export default function HeroSection({ projects }: HeroSectionProps) {
                 {/* Left Column: Direct Thesis & Actions */}
                 <div className="min-w-0 space-y-6 lg:col-span-5">
                     <h1 className="font-display text-4xl font-extrabold tracking-tight text-slate-50 sm:text-5xl lg:text-[3.25rem] lg:leading-[1.06]">
-                        Full-Stack Systems Built to Run in Production.
+                        Full-Stack &amp; QA Engineer Building Production Systems.
                     </h1>
 
                     <p className="max-w-lg text-base leading-relaxed text-slate-300">
