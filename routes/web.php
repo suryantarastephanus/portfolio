@@ -3,10 +3,12 @@
 use App\Http\Controllers\Admin\PortfolioManagementController;
 use App\Http\Controllers\DashboardController;
 use App\Http\Controllers\PortfolioController;
+use App\Http\Controllers\SitemapController;
 use App\Http\Controllers\UserController;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', [PortfolioController::class, 'index'])->name('home');
+Route::get('/sitemap.xml', SitemapController::class)->name('sitemap');
 Route::get('/projects/{project:slug}', [PortfolioController::class, 'show'])->name('projects.show');
 Route::post('/comments', [PortfolioController::class, 'storeComment'])->name('comments.store');
 Route::post('/contact', [PortfolioController::class, 'storeContact'])->name('contact.store');

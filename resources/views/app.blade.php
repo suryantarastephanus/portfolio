@@ -5,14 +5,11 @@
         <meta name="viewport" content="width=device-width, initial-scale=1">
 
         <!-- Google tag (gtag.js) -->
-        <script async src="https://www.googletagmanager.com/gtag/js?id=G-PTR6ZQ3W60"></script>
         <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TR4TZ8L2"></script>
         <script>
             window.dataLayer = window.dataLayer || [];
             function gtag(){dataLayer.push(arguments);}
             gtag('js', new Date());
-
-            gtag('config', 'G-PTR6ZQ3W60');
         </script>
 
         {{-- Inline script to detect stored theme preference and apply it immediately to prevent FOUC --}}

@@ -59,8 +59,9 @@ if (typeof window !== 'undefined') {
     });
 
     router.on('navigate', (event) => {
-        if (typeof window.gtag === 'function') {
-            window.gtag('config', 'G-PTR6ZQ3W60', {
+        if (Array.isArray(window.dataLayer)) {
+            window.dataLayer.push({
+                event: 'page_view',
                 page_path: event.detail.page.url,
             });
         }
