@@ -8,7 +8,7 @@ use XMLWriter;
 
 class SitemapController extends Controller
 {
-    public function __invoke(): Response
+    public function index(): Response
     {
         $projects = Project::query()
             ->orderBy('sort_order')
@@ -49,6 +49,25 @@ class SitemapController extends Controller
 
         return response($xml->outputMemory(), 200, [
             'Content-Type' => 'application/xml; charset=UTF-8',
+        ]);
+    }
+
+    public function robots(): Response
+    {
+        $content = implode("\n", [
+            'User-agent: *',
+            'Disallow: /dashboard',
+            'Disallow: /settings',
+            'Disallow: /users',
+            'Disallow: /login',
+            'Disallow: /register',
+            '',
+            'Sitemap: '.route('sitemap'),
+            '',
+        ]);
+
+        return response($content, 200, [
+            'Content-Type' => 'text/plain; charset=UTF-8',
         ]);
     }
 

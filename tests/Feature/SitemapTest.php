@@ -39,3 +39,14 @@ test('sitemap returns valid xml with home url when no projects exist', function 
     expect(count($xml->url))->toBe(1);
     expect((string) $xml->url[0]->loc)->toBe(route('home'));
 });
+
+test('robots txt returns valid directives with sitemap url', function (): void {
+    $response = $this->get('/robots.txt');
+
+    $response->assertOk();
+    expect($response->headers->get('Content-Type'))->toContain('text/plain');
+    expect($response->getContent())
+        ->toContain('User-agent: *')
+        ->toContain('Disallow: /dashboard')
+        ->toContain('Sitemap: '.route('sitemap'));
+});
